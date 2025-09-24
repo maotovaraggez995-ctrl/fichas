@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestión de Fichas - SENA CTPI</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="container mt-4">
+
+  <div id="login-container">
+    <h3 class="mb-3">Iniciar sesión</h3>
+    <form id="login-form">
+      <div class="mb-3">
+        <label for="username" class="form-label">Usuario</label>
+        <input type="text" id="username" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label for="password" class="form-label">Contraseña</label>
+        <input type="password" id="password" class="form-control" required>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Ingresar</button>
+    </form>
+    <p id="login-error" class="text-danger mt-2"></p>
+  </div>
+
+  <div id="main-container" class="hidden">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h4>Bienvenido, <span id="user-display"></span></h4>
+      <button id="logout-btn" class="btn btn-danger">Cerrar sesión</button>
+    </div>
+
+    <div class="mb-3">
+      <label for="selectFicha" class="form-label">Ficha</label>
+      <input list="listaFichas" id="selectFicha" class="form-control" placeholder="Selecciona o escribe una ficha">
+      <datalist id="listaFichas"></datalist>
+      <button id="btnBuscar" class="btn btn-primary mt-2">Buscar</button>
+    </div>
+
+    <div id="programa-info" class="programa-info mb-3"></div>
+
+    <div class="table-container">
+      <table id="tablaAprendices" class="table table-striped">
+        <thead class="table-dark">
+          <tr>
+            <th>Tipo de documento</th>
+            <th>Número de documento</th>
+            <th>Nombre</th>
+            <th>Primer apellido</th>
+            <th>Segundo apellido</th>
+            <th>Estado del aprendiz</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+  
+  <footer class="mt-4 text-center">
+    <p>Elaborado por: Mauro piscokinetico, mecatronico, psicologico, simbiotico, excentrico</p>
+    <p>Tecnólogo en Análisis y Desarrollo de Software</p>
+    <p>Ficha 3064975</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

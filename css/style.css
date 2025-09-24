@@ -1,0 +1,99 @@
+/* Reset general */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+  color: #333333;
+  line-height: 1.6;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Login */
+#login-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+#login-container h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0003cc;
+}
+
+/* Pantalla principal */
+.programa-info {
+  background-color: #e8f4ff;
+  padding: 15px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: #0e00cc;
+  color: rgb(255, 255, 255);
+}
+
+
+/* Footer */
+footer {
+  padding-top: 15px;
+  border-top: 1px solid #ddd;
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+}
+.btn-primary {
+  background-color: #000f96 !important; /* Azul profundo */
+  border: none !important;
+  color: white !important;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.btn-danger {
+  background-color: #91000e !important; /* Rojo elegante */
+  border: none !important;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+button:active {
+  transform: scale(0.97);
+}
+/* Encabezado de la tabla */
+.table-dark th {
+  background-color: #0b0168e5 !important; /* Azul corporativo */
+  color: white !important;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Filas resaltadas de retirados */
+.retiro td {
+  color: #7a0000 !important;            /* Asegura que el texto de todas las celdas sea rojo */
+  text-decoration: none !important;      /* Elimina subrayado en celdas */
+}
+
+/* Fila cuando pasas el mouse */
+table tbody tr:hover {
+  background-color: #f2f2f2;
+}
